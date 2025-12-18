@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Md Shahria Alam" />
+    <meta
+      name="description"
+      content="A modern web-based calculator with keyboard input, error handling, percentages, and a clean responsive UI."
+    />
+    <title>Calculator App (Vanilla JS)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="app" aria-label="Calculator App">
+        <header class="app__header">
+          <div class="brand">
+            <div class="brand__dot" aria-hidden="true"></div>
+            <div class="brand__text">
+              <div class="brand__title">calculator-app-js</div>
+              <div class="brand__subtitle">HTML • CSS • Vanilla JavaScript</div>
+            </div>
+          </div>
+
+          <button
+            class="icon-btn"
+            type="button"
+            id="themeToggle"
+            aria-label="Toggle theme"
+            title="Toggle theme"
+          >
+            <span class="icon-btn__icon" aria-hidden="true">◐</span>
+          </button>
+        </header>
+
+        <div class="calculator" role="application" aria-label="Calculator">
+          <div class="display" aria-label="Display">
+            <div class="display__top" id="expression" aria-live="polite"></div>
+            <div class="display__row">
+              <input
+                id="display"
+                class="display__main"
+                type="text"
+                inputmode="none"
+                autocomplete="off"
+                spellcheck="false"
+                readonly
+                aria-label="Current value"
+                value="0"
+              />
+            </div>
+            <div class="display__hint" aria-hidden="true">
+              Keyboard: 0–9 • . • + − × ÷ • Enter = • Backspace • Esc
+            </div>
+          </div>
+
+          <div class="pad" aria-label="Calculator buttons">
+            <button class="btn btn--muted" type="button" data-action="all-clear">
+              AC
+            </button>
+            <button class="btn btn--muted" type="button" data-action="clear-entry">
+              C
+            </button>
+            <button class="btn btn--muted" type="button" data-action="backspace">
+              ⌫
+            </button>
+            <button class="btn btn--op" type="button" data-operator="÷">÷</button>
+
+            <button class="btn" type="button" data-digit="7">7</button>
+            <button class="btn" type="button" data-digit="8">8</button>
+            <button class="btn" type="button" data-digit="9">9</button>
+            <button class="btn btn--op" type="button" data-operator="×">×</button>
+
+            <button class="btn" type="button" data-digit="4">4</button>
+            <button class="btn" type="button" data-digit="5">5</button>
+            <button class="btn" type="button" data-digit="6">6</button>
+            <button class="btn btn--op" type="button" data-operator="−">−</button>
+
+            <button class="btn" type="button" data-digit="1">1</button>
+            <button class="btn" type="button" data-digit="2">2</button>
+            <button class="btn" type="button" data-digit="3">3</button>
+            <button class="btn btn--op" type="button" data-operator="+">+</button>
+
+            <button class="btn btn--muted" type="button" data-action="percent">
+              %
+            </button>
+            <button class="btn" type="button" data-digit="0">0</button>
+            <button class="btn" type="button" data-action="decimal">.</button>
+            <button class="btn btn--equal" type="button" data-action="equals">
+              =
+            </button>
+          </div>
+        </div>
+
+        <footer class="app__footer">
+          <div class="footer__left">
+            Built by <strong>Md Shahria Alam</strong>
+          </div>
+          <div class="footer__right">
+            Tip: press <kbd>Esc</kbd> for AC, <kbd>C</kbd> for Clear, <kbd>Enter</kbd> for =
+          </div>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
+
+
